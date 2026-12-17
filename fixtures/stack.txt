@@ -1,0 +1,5 @@
+java.lang.NoSuchMethodError: net.tfc.tech.TFCBlock.method()V
+	at net.tfc.tech.TFCBlock.<init>(TFCBlock.java:42) ~[terrafirmacraft-1.20.1.jar:?]
+	at net.tfc.tech.TFCMod.init(TFCMod.java:15) ~[terrafirmacraft-1.20.1.jar:?]
+Caused by: java.lang.NoSuchFieldError: net.tfc.tech.TFCBlock.field
+	at net.tfc.tech.TFCBlock.<clinit>(TFCBlock.java:10) ~[terrafirmacraft-1.20.1.jar:?]

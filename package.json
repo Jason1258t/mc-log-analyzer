@@ -2,7 +2,7 @@
   "name": "@jason1258t/mc-log-analyzer",
   "version": "0.1.0",
   "private": true,
-  "description": "Структурированный анализ логов и crash reports Minecraft с необязательным индексом модов.",
+  "description": "Structured analysis of Minecraft logs and crash reports with optional mod/class index.",
   "type": "module",
   "license": "MIT",
   "author": "Jason1258t",
@@ -22,5 +22,25 @@
     "README.md",
     "LICENSE",
     "NOTICE"
-  ]
+  ],
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./cli/mcp-format": "./dist/cli/mcp-format.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "jvm-class-inspector": "0.1.0"
+  },
+  "devDependencies": {
+    "oxlint": "1.98.0",
+    "prettier": "3.10.3"
+  },
+  "scripts": {
+    "lint": "oxlint src cli",
+    "format:check": "prettier --check .",
+    "check": "npm run lint && npm run format:check && node --input-type=module -e \"await import('./dist/index.mjs')\"",
+    "build": "node scripts/build.mjs"
+  }
 }
