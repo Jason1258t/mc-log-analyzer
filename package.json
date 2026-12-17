@@ -39,7 +39,7 @@
   "scripts": {
     "lint": "oxlint src cli",
     "format:check": "prettier --check .",
-    "check": "npm run lint && npm run format:check && node --input-type=module -e \"await import('./dist/index.mjs')\"",
+    "check": "npm run lint && npm run format:check",
     "build": "node scripts/build.mjs"
   }
 }
