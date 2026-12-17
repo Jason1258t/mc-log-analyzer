@@ -6,3 +6,4 @@ npm-debug.log*
 .turbo
 coverage/
 *.report.zip
+*.tgz
