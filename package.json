@@ -1,6 +1,6 @@
 {
   "name": "@jason1258t/mc-log-analyzer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Structured analysis of Minecraft logs and crash reports with optional mod/class index.",
   "type": "module",
   "license": "MIT",

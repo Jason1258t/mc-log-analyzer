@@ -82,7 +82,7 @@ export function logAnalyze(a) {
       return (
         level === "warn" ||
         level === "all" ||
-        (r.extra.length > 0 && r.extra.some((l) => /^\s*at\s+/.test(l))) ||
+        (r.extra.length > 0 && r.extra.some((l) => FRAME.test(l))) ||
         IMPORTANT_WARN.test(r.msg)
       );
     return level === "all" || Boolean(q);

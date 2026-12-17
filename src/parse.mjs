@@ -101,8 +101,10 @@ export function frameInfo(f, index) {
     owner = "jdk/библиотека";
     platform = true;
   } else {
+    // Как прежний инструмент TFC: класс без записи в индексе — платформенный кадр,
+    // чтобы он не вытеснял кадры модов из коротких стеков.
     owner = jarName ?? "?";
-    platform = false;
+    platform = true;
   }
   const h = parseHandler(method);
   return {
