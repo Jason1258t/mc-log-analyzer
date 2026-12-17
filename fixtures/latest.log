@@ -1,0 +1,11 @@
+[14:20:01] [Server thread/INFO]: Starting minecraft server version 1.20.1
+[14:20:05] [Server thread/INFO]: Loading mods: 42
+[14:20:12] [Server thread/WARN]: Mod terrafirmacraft is missing dependencies
+[14:20:18] [Server thread/INFO]: Player /192.168.1.42:56789 logged in with entity id 101 at (100.5, 64.0, -200.3)
+[14:20:22] [Server thread/ERROR]: Couldn't load recipe tfc:metal/ingot/copper from json
+[14:20:22] [Server thread/ERROR]: Unknown registry key in ResourceKey[minecraft:item / tfc:copper_ingot]: tfc:copper_ingot
+[14:20:30] [Server thread/WARN]: Can't keep up! Running 5200ms or 104 ticks behind
+[14:20:35] [Server thread/ERROR]: java.lang.NullPointerException: Unexpected error
+	at net.minecraft.server.MinecraftServer.tick(MinecraftServer.java:100) ~[server.jar:?]
+[14:20:40] [Server thread/INFO]: Saving and pausing game...
+[14:20:45] [Server thread/INFO]: Player /10.0.0.5:12345 lost connection: Disconnected

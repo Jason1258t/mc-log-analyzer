@@ -1,0 +1,6 @@
+[14:20:01] [INFO] KubeJS initialized
+[14:20:05] [ERROR] Failed to create custom recipe from json tfc:metal/ingot/copper
+[14:20:05] [ERROR] Unknown registry key in ResourceKey[minecraft:item / tfc:copper_ingot]: tfc:copper_ingot
+[14:20:10] [WARN] @Mixin target net.tfc.tech.TFCBlock was not found tfc.mixins.json:TFCBlockMixin from mod terrafirmacraft
+[14:20:15] [ERROR] Mod ID: 'tfc', Requested by: 'addon', Expected range: '1.20.1', Actual version: '1.20.0'
+[14:20:20] [INFO] Server scripts loaded: server_scripts:example.js#15

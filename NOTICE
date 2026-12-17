@@ -1,0 +1,11 @@
+third-party:
+
+- jvm-class-inspector 0.1.0 (MIT)
+  Source: https://github.com/Jason1258t/jvm-class-inspector
+  Used for JVM class-file analysis (optional, when a mod/class index is provided).
+  Copyright (c) 2026 Jason1258t.
+
+our code:
+
+- @jason1258t/mc-log-analyzer (MIT)
+  Copyright (c) 2026 Jason1258t.
