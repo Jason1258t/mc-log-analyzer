@@ -4,9 +4,9 @@
  * Ядро не импортирует сюда; отдельный слой, без смешивания с core.
  */
 
-import { logAnalyze } from "../src/index.mjs";
-import { clip } from "../src/fmt.mjs";
-import { maskIp } from "../src/mask.mjs";
+import { logAnalyze } from "../index.mjs";
+import { clip } from "../fmt.mjs";
+import { maskIp } from "../mask.mjs";
 
 /** MCP-ответ инструмента log_analyze: structuredContent + текстовое содержимое. */
 export async function mcpLogAnalyze(a) {
